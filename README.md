@@ -189,6 +189,12 @@ The following Payload objects are available in this library:
 - `Payload\CheckFront`
 - `Payload\CheckBack`
 
+**Disputes:**
+- `Payload\Dispute`
+- `Payload\DisputeStage`
+- `Payload\DisputeResponse`
+- `Payload\DisputeAttachment`
+
 **Other:**
 - `Payload\Webhook`
 - `Payload\AccessToken`
