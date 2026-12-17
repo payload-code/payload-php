@@ -35,5 +35,9 @@ require(dirname(__FILE__) . '/Payload/CheckFront.php');
 require(dirname(__FILE__) . '/Payload/CheckBack.php');
 require(dirname(__FILE__) . '/Payload/ProcessingRule.php');
 require(dirname(__FILE__) . '/Payload/ProcessingSettings.php');
+require(dirname(__FILE__) . '/Payload/Dispute.php');
+require(dirname(__FILE__) . '/Payload/DisputeStage.php');
+require(dirname(__FILE__) . '/Payload/DisputeResponse.php');
+require(dirname(__FILE__) . '/Payload/DisputeAttachment.php');
 
 ?>
